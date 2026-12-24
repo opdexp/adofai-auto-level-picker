@@ -1,0 +1,10 @@
+{
+  "Id": "AutoLevelPicker",
+  "DisplayName": "Auto Level Picker",
+  "Author": "DSH",
+  "Version": "1.2.0",
+  "ManagerVersion": "0.33.0",
+  "AssemblyName": "AutoLevelPicker.dll",
+  "EntryMethod": "AutoLevelPicker.Main.Load",
+  "Requirements": []
+}

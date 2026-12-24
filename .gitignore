@@ -1,0 +1,19 @@
+# Build outputs
+bin/
+obj/
+dist/
+
+# IDE / user-specific files
+.vs/
+*.user
+*.suo
+*.csproj.user
+
+# Local runtime files (UMM settings, cache, logs)
+Settings.xml
+*.cache
+*.log
+*.pdb
+
+# Local tool state
+.dsh/
