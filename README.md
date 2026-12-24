@@ -7,9 +7,11 @@
 <p align="center">
   <img alt="C# / .NET Framework 4.8" src="https://img.shields.io/badge/C%23-.NET%20Framework%204.8-512BD4?style=flat-square">
   <img alt="UnityModManager 0.33.0.0" src="https://img.shields.io/badge/UnityModManager-0.33.0.0-2ea44f?style=flat-square">
-  <img alt="version 1.2.0" src="https://img.shields.io/badge/version-1.2.0-0969da?style=flat-square">
+  <a href="https://github.com/opdexp/adofai-auto-level-picker/releases/tag/v1.2.0"><img alt="version 1.2.0" src="https://img.shields.io/badge/version-1.2.0-0969da?style=flat-square"></a>
   <img alt="platform Windows" src="https://img.shields.io/badge/platform-Windows-0078d4?style=flat-square">
 </p>
+
+<p align="center"><a href="https://github.com/opdexp/adofai-auto-level-picker/releases/download/v1.2.0/AutoLevelPicker-1.2.0.zip"><strong>下载 AutoLevelPicker v1.2.0 安装包</strong></a></p>
 
 > 适用于 Windows 平台上的 *A Dance of Fire and Ice*（ADOFAI），通过 [UnityModManager](https://www.nexusmods.com/site/mods/21)（UMM）加载。当前版本基于游戏当前的 Unity 6000.3.101 构建、UMM 0.33.0.0。
 
@@ -41,11 +43,11 @@
 
 ## 安装
 
-本仓库以**源码形式**发布，不包含游戏本体或游戏程序集。需要先构建出 `AutoLevelPicker.dll`（见[构建](#构建)），或使用已构建好的模组文件夹。
+推荐直接从 [GitHub Releases](https://github.com/opdexp/adofai-auto-level-picker/releases/tag/v1.2.0) 下载预构建的 **`AutoLevelPicker-1.2.0.zip`**。仓库同时提供完整源码，不包含游戏本体或游戏程序集；也可以按下文[构建](#构建)自行编译。
 
 1. 退出游戏。
 2. 确认游戏已安装 **UnityModManager 0.33.0.0**。
-3. 把 `AutoLevelPicker` 模组文件夹放到游戏目录的 `Mods` 下：
+3. 将 `AutoLevelPicker-1.2.0.zip` 中的 `AutoLevelPicker` 文件夹整体解压到游戏目录的 `Mods` 下，使目录结构为：
 
    ```text
    <游戏安装目录>\Mods\AutoLevelPicker\
@@ -54,7 +56,7 @@
    └─ README.md
    ```
 
-   如果使用 `build.ps1`，直接使用它生成的 `dist\AutoLevelPicker` 文件夹（或 `dist\AutoLevelPicker-1.2.0.zip`）。
+   如果使用 `build.ps1` 自行构建，也可以直接使用它生成的 `dist\AutoLevelPicker` 文件夹（或 `dist\AutoLevelPicker-1.2.0.zip`）。
 4. 启动游戏，打开 UMM 窗口，确认 **Auto Level Picker** 显示版本 `1.2.0` 且处于启用（Active）状态。
 
 ## 使用
@@ -160,7 +162,7 @@ AutoLevelPicker/
       └─ editor.png            开发测试时的编辑器截图
 ```
 
-`bin/`、`obj/`、`dist/`、`Settings.xml`、UMM 的 `*.cache` 等均为本地构建/运行产物，已写入 `.gitignore`，不纳入仓库。
+`bin/`、`obj/`、`dist/`、`Settings.xml`、UMM 的 `*.cache` 等均为本地构建/运行产物，已写入 `.gitignore`，不纳入 Git 历史。正式安装包 `dist\AutoLevelPicker-1.2.0.zip` 作为本仓库 GitHub Release 的附件分发。
 
 ## 已知限制
 
